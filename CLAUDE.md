@@ -14,6 +14,7 @@ Meu negócio de freelancer: sites, CRM e automações para **clínicas odontoló
 | [memória.md](memória.md) | Regras do negócio: nicho, serviços, preços, forma de pagamento, tom do pitch e histórico de decisões |
 | `CLAUDE.md` | Este arquivo: regras de trabalho e mapa do projeto |
 | [prospeccao/](prospeccao/) | Listas de leads. `clinicas-sao-roque.xlsx`: clínicas sem site ou com site fraco (pesquisa de 17/12/2026, abas "Clínicas (leads)", "Descartadas" e "Como foi feito") |
+| [crm-sorriso-vivo/](crm-sorriso-vivo/) | CRM da Clínica Sorriso Vivo (HTML/CSS/JS puro). Como abrir e estrutura no [README](crm-sorriso-vivo/README.md); testes: `node --test crm-sorriso-vivo/tests/` |
 
 Regras do negócio (sempre seguir): @memória.md
 

@@ -3,7 +3,7 @@
 > Este arquivo guarda as regras, definições e princípios de como eu trabalho.
 > Toda nova alteração, regra, definição ou princípio deve ser registrada aqui.
 
-_Última atualização: 16/12/2026_
+_Última atualização: 29/12/2026_
 
 ---
 
@@ -52,6 +52,8 @@ Clínicas odontológicas em **São Roque (SP) e região**.
 - **Tudo que for enviado a um cliente passa pela minha revisão antes.**
 - **Manter este arquivo atualizado:** sempre que houver novas alterações, regras, definições ou princípios que afetem a forma de trabalhar, atualizar o `memória.md`.
 - **Versionamento no GitHub:** sempre que criarmos uma nova funcionalidade, salvar as atualizações como commit e enviar para o repositório no GitHub.
+- **Projetos de clientes com dados de exemplo:** quando o sistema vem com dados para demonstração, eles são fictícios e ficam marcados como "dados de demonstração" na tela.
+- **Identidade visual do cliente:** sistemas feitos para uma clínica seguem a paleta e as fontes do site dela.
 - **CLAUDE.md enxuto:** o `CLAUDE.md` guarda regras, funcionamento do projeto e referências a outros arquivos, com no máximo 200 linhas.
 
 ---
@@ -60,3 +62,4 @@ Clínicas odontológicas em **São Roque (SP) e região**.
 
 - 16/12/2026: criação do arquivo com nicho, serviços, preços, forma de pagamento, tom do pitch e regras.
 - 16/12/2026: projeto passa a ser versionado no GitHub (commit a cada nova funcionalidade) e `CLAUDE.md` vira o guia do projeto (máx. 200 linhas).
+- 29/12/2026: criado o CRM da Clínica Sorriso Vivo (`crm-sorriso-vivo/`), com testes automáticos. Regras novas: dados de demonstração sempre fictícios e marcados; sistemas seguem a identidade visual do site do cliente.
