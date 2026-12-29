@@ -54,6 +54,7 @@ Clínicas odontológicas em **São Roque (SP) e região**.
 - **Versionamento no GitHub:** sempre que criarmos uma nova funcionalidade, salvar as atualizações como commit e enviar para o repositório no GitHub.
 - **Projetos de clientes com dados de exemplo:** quando o sistema vem com dados para demonstração, eles são fictícios e ficam marcados como "dados de demonstração" na tela.
 - **Identidade visual do cliente:** sistemas feitos para uma clínica seguem a paleta e as fontes do site dela.
+- **Handoff por contexto (hook global):** ao chegar em 350k tokens de contexto, o Claude escreve `status.md` na raiz do projeto. Em 400k, não começa nada novo, termina o pendente, atualiza o `status.md` e abre uma nova conversa que continua a partir dele. Script: `~/.claude/hooks/context-handoff.py`.
 - **CLAUDE.md enxuto:** o `CLAUDE.md` guarda regras, funcionamento do projeto e referências a outros arquivos, com no máximo 200 linhas.
 
 ---
@@ -63,3 +64,4 @@ Clínicas odontológicas em **São Roque (SP) e região**.
 - 16/12/2026: criação do arquivo com nicho, serviços, preços, forma de pagamento, tom do pitch e regras.
 - 16/12/2026: projeto passa a ser versionado no GitHub (commit a cada nova funcionalidade) e `CLAUDE.md` vira o guia do projeto (máx. 200 linhas).
 - 29/12/2026: criado o CRM da Clínica Sorriso Vivo (`crm-sorriso-vivo/`), com testes automáticos. Regras novas: dados de demonstração sempre fictícios e marcados; sistemas seguem a identidade visual do site do cliente.
+- 29/12/2026: criado o hook global de handoff por contexto (350k: `status.md`; 400k: finalizar, atualizar `status.md` e continuar em nova conversa).
